@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T07:59:05.739924+08:00",
-  "exchange_rate": 33.053,
+  "updated_at": "2026-12-24T13:51:20.589150+08:00",
+  "exchange_rate": 33.043,
   "summary": {
-    "nav": 8496424.0,
-    "portfolio_total": 5291487.0,
+    "nav": 8481715.0,
+    "portfolio_total": 5276778.0,
     "portfolio_cost": 4721359.0,
-    "portfolio_return_pct": 12.08,
+    "portfolio_return_pct": 11.76,
     "loan_total": 0,
     "loan_pnl": 0,
     "available_cash": 4225205.0,
@@ -14,7 +14,7 @@
     "signal_level": "neutral",
     "pos2_signal": "\u6e1b\u5009",
     "pos2_signal_level": "high",
-    "pos2_return_pct": 154.58,
+    "pos2_return_pct": 147.21,
     "thresholds": {
       "high": 30,
       "midH": 15,
@@ -24,26 +24,26 @@
     "cat_breakdown": [
       {
         "cat": "\u53f0\u7063\u5927\u76e4ETF",
-        "value": 1509546.0,
+        "value": 1468346.0,
         "cost": 1162477.0,
-        "return_pct": 29.86,
-        "actual_pct": 17.77,
+        "return_pct": 26.31,
+        "actual_pct": 17.31,
         "target_pct": 31.0,
-        "diff_pct": -13.23,
-        "target_amount": 2633892.0,
-        "diff_amount": -1124345.0,
+        "diff_pct": -13.69,
+        "target_amount": 2629332.0,
+        "diff_amount": -1160986.0,
         "strat": "\u6b632:20% \uff0b 00981A:10%"
       },
       {
         "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
-        "value": 1292157.0,
+        "value": 1287222.0,
         "cost": 870598.0,
-        "return_pct": 48.42,
-        "actual_pct": 15.21,
+        "return_pct": 47.85,
+        "actual_pct": 15.18,
         "target_pct": 20.0,
-        "diff_pct": -4.79,
-        "target_amount": 1699285.0,
-        "diff_amount": -407127.0,
+        "diff_pct": -4.82,
+        "target_amount": 1696343.0,
+        "diff_amount": -409121.0,
         "strat": "00924\u3001TOPT"
       },
       {
@@ -51,59 +51,59 @@
         "value": 245006.0,
         "cost": 432506.0,
         "return_pct": -43.35,
-        "actual_pct": 2.88,
+        "actual_pct": 2.89,
         "target_pct": 5.0,
-        "diff_pct": -2.12,
-        "target_amount": 424821.0,
-        "diff_amount": -179815.0,
+        "diff_pct": -2.11,
+        "target_amount": 424086.0,
+        "diff_amount": -179079.0,
         "strat": "\u5370\u5ea6\u57fa\u91d1 \uff0b \u4e2d\u570b\u79d1\u6280"
       },
       {
         "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
-        "value": 437227.0,
+        "value": 436333.0,
         "cost": 798615.0,
-        "return_pct": -45.25,
-        "actual_pct": 5.15,
+        "return_pct": -45.36,
+        "actual_pct": 5.14,
         "target_pct": 10.0,
-        "diff_pct": -4.85,
-        "target_amount": 849642.0,
-        "diff_amount": -412416.0,
+        "diff_pct": -4.86,
+        "target_amount": 848171.0,
+        "diff_amount": -411838.0,
         "strat": "Nvidia 40% / Tesla 30% / Google 30%"
       },
       {
         "cat": "\u6ce2\u6bb5-\u500b\u80a1",
-        "value": 420161.0,
+        "value": 440270.0,
         "cost": 277492,
-        "return_pct": 51.41,
-        "actual_pct": 4.95,
+        "return_pct": 58.66,
+        "actual_pct": 5.19,
         "target_pct": 6.0,
-        "diff_pct": -1.05,
-        "target_amount": 509785.0,
-        "diff_amount": -89625.0,
+        "diff_pct": -0.81,
+        "target_amount": 508903.0,
+        "diff_amount": -68632.0,
         "strat": "\u5118\u5feb\u8ce3\u6389\uff0c\u8f49\u50b5\u5238\u505c\u6cca"
       },
       {
         "cat": "\u5b58\u80a1-ETF",
-        "value": 523000.0,
+        "value": 523200.0,
         "cost": 404000,
-        "return_pct": 29.46,
-        "actual_pct": 6.16,
+        "return_pct": 29.5,
+        "actual_pct": 6.17,
         "target_pct": 5.0,
-        "diff_pct": 1.16,
-        "target_amount": 424821.0,
-        "diff_amount": 98179.0,
+        "diff_pct": 1.17,
+        "target_amount": 424086.0,
+        "diff_amount": 99114.0,
         "strat": "00919\uff0c\u586b\u606f\u5f8c\u8f49\u6b632"
       },
       {
         "cat": "\u5b58\u80a1-\u500b\u80a1",
-        "value": 524680.0,
+        "value": 536690.0,
         "cost": 429060,
-        "return_pct": 22.29,
-        "actual_pct": 6.18,
+        "return_pct": 25.09,
+        "actual_pct": 6.33,
         "target_pct": 8.0,
-        "diff_pct": -1.82,
-        "target_amount": 679714.0,
-        "diff_amount": -155034.0,
+        "diff_pct": -1.67,
+        "target_amount": 678537.0,
+        "diff_amount": -141847.0,
         "strat": "\u4e2d\u4fe1\u91d1 \uff0b \u53f0\u7a4d\u96fb"
       },
       {
@@ -111,11 +111,11 @@
         "value": 339710.0,
         "cost": 346610,
         "return_pct": -1.99,
-        "actual_pct": 4.0,
+        "actual_pct": 4.01,
         "target_pct": 5.0,
-        "diff_pct": -1.0,
-        "target_amount": 424821.0,
-        "diff_amount": -85111.0,
+        "diff_pct": -0.99,
+        "target_amount": 424086.0,
+        "diff_amount": -84376.0,
         "strat": "\u6708\u914d\uff0c\u76ee\u6a19\u5b58\u5230288\u842c"
       }
     ]
@@ -128,12 +128,12 @@
       "shares": 40000,
       "perSh": 9.49,
       "cost": 730730,
-      "price": 24.16,
+      "price": 23.46,
       "cur": "TWD",
       "note": "\u4e0a\u965020%",
       "manualPrice": null,
-      "value_twd": 966399.99,
-      "return_pct": 32.25
+      "value_twd": 938399.96,
+      "return_pct": 28.42
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -142,12 +142,12 @@
       "shares": 21000,
       "perSh": 18.465,
       "cost": 387765,
-      "price": 20.05,
+      "price": 19.5,
       "cur": "TWD",
       "note": "\u4e0a\u965010%",
       "manualPrice": null,
-      "value_twd": 421049.98,
-      "return_pct": 8.58
+      "value_twd": 409500.0,
+      "return_pct": 5.61
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -156,12 +156,12 @@
       "shares": 1000,
       "perSh": 15,
       "cost": 15000,
-      "price": 75.3,
+      "price": 73.65,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 75300.0,
-      "return_pct": 402.0
+      "value_twd": 73650.0,
+      "return_pct": 391.0
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -184,12 +184,12 @@
       "shares": 3000,
       "perSh": 12.48,
       "cost": 37440,
-      "price": 39.43,
+      "price": 39.42,
       "cur": "TWD",
       "note": "\u96f6\u6210\u672c",
       "manualPrice": null,
-      "value_twd": 118290.0,
-      "return_pct": 215.95
+      "value_twd": 118259.99,
+      "return_pct": 215.87
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -198,12 +198,12 @@
       "shares": 7117,
       "perSh": 27.66,
       "cost": 184867.8,
-      "price": 31.84,
+      "price": 31.94,
       "cur": "TWD",
       "note": "\u6bcf\u6708\u5b9a\u984d17000",
       "manualPrice": null,
-      "value_twd": 226605.28,
-      "return_pct": 22.58
+      "value_twd": 227316.98,
+      "return_pct": 22.96
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -212,12 +212,12 @@
       "shares": 6000,
       "perSh": 38.84,
       "cost": 233040,
-      "price": 72.4,
+      "price": 71.75,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 434400.01,
-      "return_pct": 86.41
+      "value_twd": 430500.0,
+      "return_pct": 84.73
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -226,12 +226,12 @@
       "shares": 242,
       "perSh": 26.84,
       "cost": 204000.51,
-      "price": 32.25,
+      "price": 31.97,
       "cur": "USD",
       "note": "\u4e0a\u965010%",
       "manualPrice": null,
-      "value_twd": 257962.15,
-      "return_pct": 26.45
+      "value_twd": 255645.09,
+      "return_pct": 25.32
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -240,12 +240,12 @@
       "shares": 15000,
       "perSh": 10.4,
       "cost": 156000,
-      "price": 13.48,
+      "price": 13.6,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 202199.99,
-      "return_pct": 29.62
+      "value_twd": 204000.01,
+      "return_pct": 30.77
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -254,12 +254,12 @@
       "shares": 1000,
       "perSh": 70.2,
       "cost": 55250,
-      "price": 52.7,
+      "price": 51.5,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 52700.0,
-      "return_pct": -4.62
+      "value_twd": 51500.0,
+      "return_pct": -6.79
     },
     {
       "cat": "\u6210\u9577-\u570b\u5916\u57fa\u91d1",
@@ -282,7 +282,7 @@
       "shares": 0,
       "perSh": 12.5,
       "cost": 187500,
-      "price": 12.28,
+      "price": 12.22,
       "cur": "TWD",
       "note": "\u7121\u914d\u606f",
       "manualPrice": null,
@@ -296,12 +296,12 @@
       "shares": 50,
       "perSh": 23.91,
       "cost": 37547.67,
-      "price": 8.99,
+      "price": 9.05,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 14857.32,
-      "return_pct": -60.43
+      "value_twd": 14951.96,
+      "return_pct": -60.18
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -314,8 +314,8 @@
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 22636.68,
-      "return_pct": 110.21
+      "value_twd": 22629.83,
+      "return_pct": 110.15
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -328,8 +328,8 @@
       "cur": "USD",
       "note": "\u5bcc\u90a616 \u5143\u592714",
       "manualPrice": null,
-      "value_twd": 65158.7,
-      "return_pct": -62.68
+      "value_twd": 65138.99,
+      "return_pct": -62.69
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -342,8 +342,8 @@
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 219675.2,
-      "return_pct": 50.27
+      "value_twd": 219608.73,
+      "return_pct": 50.22
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -380,12 +380,12 @@
       "shares": 7,
       "perSh": 168.169,
       "cost": 36972.38,
-      "price": 496.6,
+      "price": 492.88,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 114898.84,
-      "return_pct": 210.77
+      "value_twd": 114003.64,
+      "return_pct": 208.35
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -422,12 +422,12 @@
       "shares": 100,
       "perSh": 886,
       "cost": 88600,
-      "price": 812.0,
+      "price": 803.0,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 81200.0,
-      "return_pct": -8.35
+      "value_twd": 80300.0,
+      "return_pct": -9.37
     },
     {
       "cat": "\u6ce2\u6bb5-\u500b\u80a1",
@@ -436,12 +436,12 @@
       "shares": 192,
       "perSh": 1,
       "cost": 192,
-      "price": 27.4,
+      "price": 27.45,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 5260.8,
-      "return_pct": 2640.0
+      "value_twd": 5270.4,
+      "return_pct": 2645.0
     },
     {
       "cat": "\u6ce2\u6bb5-\u500b\u80a1",
@@ -450,12 +450,12 @@
       "shares": 100,
       "perSh": 769,
       "cost": 76900,
-      "price": 2115.0,
+      "price": 2325.0,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 211500.0,
-      "return_pct": 175.03
+      "value_twd": 232500.0,
+      "return_pct": 202.34
     },
     {
       "cat": "\u5b58\u80a1-ETF",
@@ -464,12 +464,12 @@
       "shares": 20000,
       "perSh": 20.2,
       "cost": 404000,
-      "price": 26.15,
+      "price": 26.16,
       "cur": "TWD",
       "note": "\u4e2d\u4fe115000/\u570b\u6cf05000",
       "manualPrice": null,
-      "value_twd": 522999.99,
-      "return_pct": 29.46
+      "value_twd": 523200.0,
+      "return_pct": 29.5
     },
     {
       "cat": "\u5b58\u80a1-\u500b\u80a1",
@@ -478,12 +478,12 @@
       "shares": 100,
       "perSh": 1795,
       "cost": 179500,
-      "price": 2065.0,
+      "price": 2120.0,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 206500.0,
-      "return_pct": 15.04
+      "value_twd": 212000.0,
+      "return_pct": 18.11
     },
     {
       "cat": "\u5b58\u80a1-\u500b\u80a1",
@@ -492,12 +492,12 @@
       "shares": 4000,
       "perSh": 28.64,
       "cost": 114560,
-      "price": 55.2,
+      "price": 56.4,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 220800.0,
-      "return_pct": 92.74
+      "value_twd": 225600.01,
+      "return_pct": 96.93
     },
     {
       "cat": "\u50b5\u5238",
@@ -551,9 +551,9 @@
       "cur": "TWD",
       "note": "",
       "manualPrice": 15.7,
-      "price": 10.82,
-      "value_twd": 97380.0,
-      "return_pct": -27.87
+      "price": 11.01,
+      "value_twd": 99090.0,
+      "return_pct": -26.6
     }
   ],
   "loan": [],
@@ -1432,93 +1432,93 @@
   "us_exposure": [
     {
       "sym": "LLY",
-      "value_usd": 7207.66,
-      "value_twd": 238235.0,
+      "value_usd": 7206.34,
+      "value_twd": 238119.0,
       "direct_usd": 6646.15,
-      "etf_usd": 561.51
+      "etf_usd": 560.19
     },
     {
       "sym": "NVDA",
-      "value_usd": 6736.43,
-      "value_twd": 222659.0,
+      "value_usd": 6719.48,
+      "value_twd": 222032.0,
       "direct_usd": 1971.34,
-      "etf_usd": 4765.09
+      "etf_usd": 4748.14
     },
     {
       "sym": "PANW",
-      "value_usd": 3476.2,
-      "value_twd": 114899.0,
-      "direct_usd": 3476.2,
+      "value_usd": 3450.16,
+      "value_twd": 114004.0,
+      "direct_usd": 3450.16,
       "etf_usd": 0.0
     },
     {
       "sym": "AAPL",
-      "value_usd": 2193.22,
-      "value_twd": 72492.0,
+      "value_usd": 2185.07,
+      "value_twd": 72201.0,
       "direct_usd": 684.86,
-      "etf_usd": 1508.36
+      "etf_usd": 1500.21
     },
     {
       "sym": "AVGO",
-      "value_usd": 2154.03,
-      "value_twd": 71197.0,
+      "value_usd": 2145.8,
+      "value_twd": 70904.0,
       "direct_usd": 0.0,
-      "etf_usd": 2154.03
+      "etf_usd": 2145.8
     },
     {
       "sym": "GOOGL",
-      "value_usd": 1987.28,
-      "value_twd": 65686.0,
+      "value_usd": 1985.42,
+      "value_twd": 65604.0,
       "direct_usd": 0.0,
-      "etf_usd": 1987.28
+      "etf_usd": 1985.42
     },
     {
       "sym": "MSFT",
-      "value_usd": 1963.09,
-      "value_twd": 64886.0,
+      "value_usd": 1959.92,
+      "value_twd": 64762.0,
       "direct_usd": 0.0,
-      "etf_usd": 1963.09
+      "etf_usd": 1959.92
     },
     {
       "sym": "AMD",
-      "value_usd": 1709.55,
-      "value_twd": 56506.0,
+      "value_usd": 1699.82,
+      "value_twd": 56167.0,
       "direct_usd": 0.0,
-      "etf_usd": 1709.55
+      "etf_usd": 1699.82
     },
     {
       "sym": "META",
-      "value_usd": 1173.63,
-      "value_twd": 38792.0,
+      "value_usd": 1174.65,
+      "value_twd": 38814.0,
       "direct_usd": 0.0,
-      "etf_usd": 1173.63
+      "etf_usd": 1174.65
     },
     {
       "sym": "TSLA",
-      "value_usd": 1053.65,
-      "value_twd": 34826.0,
+      "value_usd": 1051.98,
+      "value_twd": 34761.0,
       "direct_usd": 0.0,
-      "etf_usd": 1053.65
+      "etf_usd": 1051.98
     },
     {
       "sym": "AMZN",
-      "value_usd": 942.68,
-      "value_twd": 31158.0,
+      "value_usd": 940.75,
+      "value_twd": 31085.0,
       "direct_usd": 0.0,
-      "etf_usd": 942.68
+      "etf_usd": 940.75
     },
     {
       "sym": "TSM",
-      "value_usd": 886.54,
-      "value_twd": 29303.0,
+      "value_usd": 885.32,
+      "value_twd": 29254.0,
       "direct_usd": 0.0,
-      "etf_usd": 886.54
+      "etf_usd": 885.32
     },
     {
       "sym": "PATH",
-      "value_usd": 449.5,
-      "value_twd": 14857.0,
-      "direct_usd": 449.5,
+      "value_usd": 452.5,
+      "value_twd": 14952.0,
+      "direct_usd": 452.5,
       "etf_usd": 0.0
     },
     {
@@ -1614,55 +1614,55 @@
     }
   },
   "twii_market": {
-    "close": 37271.13,
+    "close": 38040.02,
     "close_date": "2026/12/24",
     "ath": 49822.55,
     "ath_date": "2026/10/06",
-    "drop_pct": -25.19,
-    "ma20": 39105.44,
-    "ma60": 43145.05,
-    "ma240": 40396.08,
+    "drop_pct": -23.65,
+    "ma20": 38932.81,
+    "ma60": 42645.63,
+    "ma240": 40515.99,
     "triggers": [
       {
         "name": "\u8dcc10%(\u5df2\u7834\u6708\u7dda)\u6295\u516515%",
         "trigger": 44840.3,
-        "amount": 254893.0,
-        "gap": -7569.0,
+        "amount": 254451.0,
+        "gap": -6800.0,
         "triggered": true
       },
       {
         "name": "\u7834\u5b63\u7dda\u6295\u516525%",
-        "trigger": 43145.05,
-        "amount": 424821.0,
-        "gap": -5874.0,
+        "trigger": 42645.63,
+        "amount": 424086.0,
+        "gap": -4606.0,
         "triggered": true
       },
       {
         "name": "\u8dcc15%(\u5df2\u7834\u5b63\u7dda)\u6295\u516520%",
         "trigger": 42349.17,
-        "amount": 339857.0,
-        "gap": -5078.0,
+        "amount": 339269.0,
+        "gap": -4309.0,
         "triggered": true
       },
       {
         "name": "\uff08\u7d04\u5e74\u7dda\uff09\u783419%\u6295\u516510%",
         "trigger": 40356.27,
-        "amount": 169928.0,
-        "gap": -3085.0,
+        "amount": 169634.0,
+        "gap": -2316.0,
         "triggered": true
       },
       {
         "name": "\u783420%\u6295\u516510%",
         "trigger": 39858.04,
-        "amount": 169928.0,
-        "gap": -2587.0,
+        "amount": 169634.0,
+        "gap": -1818.0,
         "triggered": true
       },
       {
         "name": "\u5e74\u7dda\u4e0b\u783420%\u6295\u516510%",
         "trigger": 39858.04,
-        "amount": 169928.0,
-        "gap": -2587.0,
+        "amount": 169634.0,
+        "gap": -1818.0,
         "triggered": true
       }
     ]
@@ -1670,8 +1670,8 @@
   "logs": {
     "yfinance": "ok (23 prices)",
     "twse_backup": "ok (2 prices)",
-    "usd_twd": 33.053,
+    "usd_twd": 33.043,
     "finmind": "ok (upcoming:0, ytd:49)",
-    "twii": "ok (37,271 | ATH:49,823)"
+    "twii": "ok (38,040 | ATH:49,823)"
   }
 }
