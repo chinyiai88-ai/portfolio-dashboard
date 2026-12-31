@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T18:17:39.986800+08:00",
-  "exchange_rate": 33.112,
+  "updated_at": "2027-01-01T02:27:32.752216+08:00",
+  "exchange_rate": 33.115,
   "summary": {
-    "nav": 8538956.0,
-    "portfolio_total": 5334019.0,
+    "nav": 8575718.0,
+    "portfolio_total": 5370781.0,
     "portfolio_cost": 4721359.0,
-    "portfolio_return_pct": 12.98,
+    "portfolio_return_pct": 13.75,
     "loan_total": 0,
     "loan_pnl": 0,
     "available_cash": 4225205.0,
@@ -14,7 +14,7 @@
     "signal_level": "neutral",
     "pos2_signal": "\u6e1b\u5009",
     "pos2_signal_level": "high",
-    "pos2_return_pct": 155.22,
+    "pos2_return_pct": 160.17,
     "thresholds": {
       "high": 30,
       "midH": 15,
@@ -24,26 +24,26 @@
     "cat_breakdown": [
       {
         "cat": "\u53f0\u7063\u5927\u76e4ETF",
-        "value": 1516296.0,
+        "value": 1537176.0,
         "cost": 1162477.0,
-        "return_pct": 30.44,
-        "actual_pct": 17.76,
+        "return_pct": 32.23,
+        "actual_pct": 17.92,
         "target_pct": 31.0,
-        "diff_pct": -13.24,
-        "target_amount": 2647076.0,
-        "diff_amount": -1130780.0,
+        "diff_pct": -13.08,
+        "target_amount": 2658473.0,
+        "diff_amount": -1121297.0,
         "strat": "\u6b632:20% \uff0b 00981A:10%"
       },
       {
         "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
-        "value": 1271589.0,
+        "value": 1280602.0,
         "cost": 870598.0,
-        "return_pct": 46.06,
-        "actual_pct": 14.89,
+        "return_pct": 47.09,
+        "actual_pct": 14.93,
         "target_pct": 20.0,
-        "diff_pct": -5.11,
-        "target_amount": 1707791.0,
-        "diff_amount": -436202.0,
+        "diff_pct": -5.07,
+        "target_amount": 1715144.0,
+        "diff_amount": -434541.0,
         "strat": "00924\u3001TOPT"
       },
       {
@@ -51,59 +51,59 @@
         "value": 245006.0,
         "cost": 432506.0,
         "return_pct": -43.35,
-        "actual_pct": 2.87,
+        "actual_pct": 2.86,
         "target_pct": 5.0,
-        "diff_pct": -2.13,
-        "target_amount": 426948.0,
-        "diff_amount": -181942.0,
+        "diff_pct": -2.14,
+        "target_amount": 428786.0,
+        "diff_amount": -183780.0,
         "strat": "\u5370\u5ea6\u57fa\u91d1 \uff0b \u4e2d\u570b\u79d1\u6280"
       },
       {
         "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
-        "value": 443934.0,
+        "value": 437001.0,
         "cost": 798615.0,
-        "return_pct": -44.41,
-        "actual_pct": 5.2,
+        "return_pct": -45.28,
+        "actual_pct": 5.1,
         "target_pct": 10.0,
-        "diff_pct": -4.8,
-        "target_amount": 853896.0,
-        "diff_amount": -409962.0,
+        "diff_pct": -4.9,
+        "target_amount": 857572.0,
+        "diff_amount": -420571.0,
         "strat": "Nvidia 40% / Tesla 30% / Google 30%"
       },
       {
         "cat": "\u6ce2\u6bb5-\u500b\u80a1",
-        "value": 447164.0,
+        "value": 452386.0,
         "cost": 277492,
-        "return_pct": 61.14,
-        "actual_pct": 5.24,
+        "return_pct": 63.03,
+        "actual_pct": 5.28,
         "target_pct": 6.0,
-        "diff_pct": -0.76,
-        "target_amount": 512337.0,
-        "diff_amount": -65173.0,
+        "diff_pct": -0.72,
+        "target_amount": 514543.0,
+        "diff_amount": -62157.0,
         "strat": "\u5118\u5feb\u8ce3\u6389\uff0c\u8f49\u50b5\u5238\u505c\u6cca"
       },
       {
         "cat": "\u5b58\u80a1-ETF",
-        "value": 524000.0,
+        "value": 527400.0,
         "cost": 404000,
-        "return_pct": 29.7,
-        "actual_pct": 6.14,
+        "return_pct": 30.54,
+        "actual_pct": 6.15,
         "target_pct": 5.0,
-        "diff_pct": 1.14,
-        "target_amount": 426948.0,
-        "diff_amount": 97052.0,
+        "diff_pct": 1.15,
+        "target_amount": 428786.0,
+        "diff_amount": 98614.0,
         "strat": "00919\uff0c\u586b\u606f\u5f8c\u8f49\u6b632"
       },
       {
         "cat": "\u5b58\u80a1-\u500b\u80a1",
-        "value": 546320.0,
+        "value": 551500.0,
         "cost": 429060,
-        "return_pct": 27.33,
-        "actual_pct": 6.4,
+        "return_pct": 28.54,
+        "actual_pct": 6.43,
         "target_pct": 8.0,
-        "diff_pct": -1.6,
-        "target_amount": 683117.0,
-        "diff_amount": -136796.0,
+        "diff_pct": -1.57,
+        "target_amount": 686057.0,
+        "diff_amount": -134557.0,
         "strat": "\u4e2d\u4fe1\u91d1 \uff0b \u53f0\u7a4d\u96fb"
       },
       {
@@ -111,11 +111,11 @@
         "value": 339710.0,
         "cost": 346610,
         "return_pct": -1.99,
-        "actual_pct": 3.98,
+        "actual_pct": 3.96,
         "target_pct": 5.0,
-        "diff_pct": -1.02,
-        "target_amount": 426948.0,
-        "diff_amount": -87238.0,
+        "diff_pct": -1.04,
+        "target_amount": 428786.0,
+        "diff_amount": -89076.0,
         "strat": "\u6708\u914d\uff0c\u76ee\u6a19\u5b58\u5230288\u842c"
       }
     ]
@@ -128,12 +128,12 @@
       "shares": 40000,
       "perSh": 9.49,
       "cost": 730730,
-      "price": 24.22,
+      "price": 24.69,
       "cur": "TWD",
       "note": "\u4e0a\u965020%",
       "manualPrice": null,
-      "value_twd": 968799.97,
-      "return_pct": 32.58
+      "value_twd": 987600.02,
+      "return_pct": 35.15
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -142,12 +142,12 @@
       "shares": 21000,
       "perSh": 18.465,
       "cost": 387765,
-      "price": 20.25,
+      "price": 20.33,
       "cur": "TWD",
       "note": "\u4e0a\u965010%",
       "manualPrice": null,
-      "value_twd": 425250.0,
-      "return_pct": 9.67
+      "value_twd": 426930.0,
+      "return_pct": 10.1
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -156,12 +156,12 @@
       "shares": 1000,
       "perSh": 15,
       "cost": 15000,
-      "price": 75.45,
+      "price": 75.85,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 75450.0,
-      "return_pct": 403.0
+      "value_twd": 75850.0,
+      "return_pct": 405.67
     },
     {
       "cat": "\u53f0\u7063\u5927\u76e4ETF",
@@ -184,12 +184,12 @@
       "shares": 3000,
       "perSh": 12.48,
       "cost": 37440,
-      "price": 38.9,
+      "price": 39.25,
       "cur": "TWD",
       "note": "\u96f6\u6210\u672c",
       "manualPrice": null,
-      "value_twd": 116700.0,
-      "return_pct": 211.7
+      "value_twd": 117750.0,
+      "return_pct": 214.5
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -198,12 +198,12 @@
       "shares": 7117,
       "perSh": 27.66,
       "cost": 184867.8,
-      "price": 31.47,
+      "price": 31.86,
       "cur": "TWD",
       "note": "\u6bcf\u6708\u5b9a\u984d17000",
       "manualPrice": null,
-      "value_twd": 223971.99,
-      "return_pct": 21.15
+      "value_twd": 226747.62,
+      "return_pct": 22.65
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -212,12 +212,12 @@
       "shares": 6000,
       "perSh": 38.84,
       "cost": 233040,
-      "price": 69.55,
+      "price": 71.25,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 417300.02,
-      "return_pct": 79.07
+      "value_twd": 427500.0,
+      "return_pct": 83.44
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -226,12 +226,12 @@
       "shares": 242,
       "perSh": 26.84,
       "cost": 204000.51,
-      "price": 31.85,
+      "price": 31.44,
       "cur": "USD",
       "note": "\u4e0a\u965010%",
       "manualPrice": null,
-      "value_twd": 255217.36,
-      "return_pct": 25.11
+      "value_twd": 251954.83,
+      "return_pct": 23.51
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -240,12 +240,12 @@
       "shares": 15000,
       "perSh": 10.4,
       "cost": 156000,
-      "price": 13.86,
+      "price": 13.69,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 207899.99,
-      "return_pct": 33.27
+      "value_twd": 205349.99,
+      "return_pct": 31.63
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1ETF",
@@ -254,12 +254,12 @@
       "shares": 1000,
       "perSh": 70.2,
       "cost": 55250,
-      "price": 50.5,
+      "price": 51.3,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 50500.0,
-      "return_pct": -8.6
+      "value_twd": 51300.0,
+      "return_pct": -7.15
     },
     {
       "cat": "\u6210\u9577-\u570b\u5916\u57fa\u91d1",
@@ -296,12 +296,12 @@
       "shares": 50,
       "perSh": 23.91,
       "cost": 37547.67,
-      "price": 9.14,
+      "price": 8.935,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 15132.18,
-      "return_pct": -59.7
+      "value_twd": 14794.13,
+      "return_pct": -60.6
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -310,12 +310,12 @@
       "shares": 2,
       "perSh": 171.43,
       "cost": 10768.38,
-      "price": 339.98,
+      "price": 336.32,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 22514.84,
-      "return_pct": 109.08
+      "value_twd": 22274.48,
+      "return_pct": 106.85
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -324,12 +324,12 @@
       "shares": 14,
       "perSh": 185.283,
       "cost": 174578.27,
-      "price": 136.67,
+      "price": 134.235,
       "cur": "USD",
       "note": "\u5bcc\u90a616 \u5143\u592714",
       "manualPrice": null,
-      "value_twd": 63355.84,
-      "return_pct": -63.71
+      "value_twd": 62232.69,
+      "return_pct": -64.35
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -338,12 +338,12 @@
       "shares": 5,
       "perSh": 930.93,
       "cost": 146190.92,
-      "price": 1339.25,
+      "price": 1324.17,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 221726.23,
-      "return_pct": 51.67
+      "value_twd": 219249.47,
+      "return_pct": 49.97
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -352,7 +352,7 @@
       "shares": 0,
       "perSh": 400.17,
       "cost": 238799.64,
-      "price": 387.54,
+      "price": 384.99,
       "cur": "USD",
       "note": "\u5bcc\u90a611 \u5143\u59278",
       "manualPrice": null,
@@ -366,7 +366,7 @@
       "shares": 0,
       "perSh": 300.14,
       "cost": 153072.42,
-      "price": 282.05,
+      "price": 278.47,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
@@ -380,12 +380,12 @@
       "shares": 7,
       "perSh": 168.169,
       "cost": 36972.38,
-      "price": 522.92,
+      "price": 510.99,
       "cur": "USD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 121204.48,
-      "return_pct": 227.82
+      "value_twd": 118450.04,
+      "return_pct": 220.37
     },
     {
       "cat": "\u6210\u9577-\u7f8e\u80a1\u500b\u80a1",
@@ -436,12 +436,12 @@
       "shares": 192,
       "perSh": 1,
       "cost": 192,
-      "price": 29.5,
+      "price": 28.05,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 5664.0,
-      "return_pct": 2850.0
+      "value_twd": 5385.6,
+      "return_pct": 2705.0
     },
     {
       "cat": "\u6ce2\u6bb5-\u500b\u80a1",
@@ -450,12 +450,12 @@
       "shares": 100,
       "perSh": 769,
       "cost": 76900,
-      "price": 2385.0,
+      "price": 2440.0,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 238500.0,
-      "return_pct": 210.14
+      "value_twd": 244000.0,
+      "return_pct": 217.3
     },
     {
       "cat": "\u5b58\u80a1-ETF",
@@ -464,12 +464,12 @@
       "shares": 20000,
       "perSh": 20.2,
       "cost": 404000,
-      "price": 26.2,
+      "price": 26.37,
       "cur": "TWD",
       "note": "\u4e2d\u4fe115000/\u570b\u6cf05000",
       "manualPrice": null,
-      "value_twd": 524000.02,
-      "return_pct": 29.7
+      "value_twd": 527400.02,
+      "return_pct": 30.54
     },
     {
       "cat": "\u5b58\u80a1-\u500b\u80a1",
@@ -478,12 +478,12 @@
       "shares": 100,
       "perSh": 1795,
       "cost": 179500,
-      "price": 2150.0,
+      "price": 2175.0,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 215000.0,
-      "return_pct": 19.78
+      "value_twd": 217500.0,
+      "return_pct": 21.17
     },
     {
       "cat": "\u5b58\u80a1-\u500b\u80a1",
@@ -492,12 +492,12 @@
       "shares": 4000,
       "perSh": 28.64,
       "cost": 114560,
-      "price": 57.9,
+      "price": 58.3,
       "cur": "TWD",
       "note": "",
       "manualPrice": null,
-      "value_twd": 231600.01,
-      "return_pct": 102.16
+      "value_twd": 233200.0,
+      "return_pct": 103.56
     },
     {
       "cat": "\u50b5\u5238",
@@ -551,9 +551,9 @@
       "cur": "TWD",
       "note": "",
       "manualPrice": 15.7,
-      "price": 11.08,
-      "value_twd": 99720.0,
-      "return_pct": -26.13
+      "price": 11.2,
+      "value_twd": 100800.0,
+      "return_pct": -25.33
     }
   ],
   "loan": [],
@@ -581,54 +581,6 @@
         "est": true,
         "amount": 2400.0,
         "exDate": "2026-01-16"
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.132,
-        "exDate": "2026-01-19",
-        "payDate": "2026-02-23",
-        "note": "115",
-        "amount": 1188.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00830 \u570b\u6cf0\u8cbb\u57ce\u534a\u5c0e\u9ad4",
-        "stock_id": "00830",
-        "shares": 6000,
-        "perShare": 9.0,
-        "exDate": "2026-01-20",
-        "payDate": "2026-02-12",
-        "note": "115",
-        "amount": 54000.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-01-20",
-        "payDate": "2026-02-13",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00719B \u5143\u5927\u7f8e\u50b51-3",
-        "stock_id": "00719B",
-        "shares": 9000,
-        "perShare": 0.27,
-        "exDate": "2026-01-22",
-        "payDate": "2026-02-11",
-        "note": "115",
-        "amount": 2430.0,
-        "received": true,
-        "est": false
       },
       {
         "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
@@ -697,42 +649,6 @@
         "exDate": "2026-02-25"
       },
       {
-        "stock": "00850 \u5143\u5927\u53f0\u7063ESG",
-        "stock_id": "00850",
-        "shares": 1000,
-        "perShare": 0.8,
-        "exDate": "2026-02-26",
-        "payDate": "2026-03-20",
-        "note": "115",
-        "amount": 800.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-02-26",
-        "payDate": "2026-03-25",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.137,
-        "exDate": "2026-02-26",
-        "payDate": "2026-03-25",
-        "note": "115",
-        "amount": 1233.0,
-        "received": true,
-        "est": false
-      },
-      {
         "stock": "00919 \u7fa4\u76ca\u53f0\u7063\u7cbe\u9078\u9ad8\u606f",
         "shares": 20000,
         "perShare": 0.13,
@@ -753,66 +669,6 @@
         "est": true,
         "amount": 529.0,
         "exDate": "2026-03-13"
-      },
-      {
-        "stock": "00981A \u7d71\u4e00\u53f0\u80a1\u589e\u9577ETF",
-        "stock_id": "00981A",
-        "shares": 21000,
-        "perShare": 0.41,
-        "exDate": "2026-03-17",
-        "payDate": "2026-04-10",
-        "note": "115",
-        "amount": 8610.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00919 \u7fa4\u76ca\u53f0\u7063\u7cbe\u9078\u9ad8\u606f",
-        "stock_id": "00919",
-        "shares": 20000,
-        "perShare": 0.78,
-        "exDate": "2026-03-17",
-        "payDate": "2026-04-14",
-        "note": "115",
-        "amount": 15600.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u53f0\u7a4d\u96fb 2330",
-        "stock_id": "2330",
-        "shares": 100,
-        "perShare": 6.0,
-        "exDate": "2026-03-17",
-        "payDate": "2026-04-09",
-        "note": "114\u5e74\u7b2c3\u5b63",
-        "amount": 600.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-03-17",
-        "payDate": "2026-04-14",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-03-17",
-        "payDate": "2026-04-14",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
       },
       {
         "stock": "00893 \u570b\u6cf0\u96fb\u52d5\u8eca",
@@ -947,30 +803,6 @@
         "exDate": "2026-04-16"
       },
       {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-04-20",
-        "payDate": "2026-05-15",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-04-20",
-        "payDate": "2026-05-15",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
         "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
         "shares": 9000,
         "perShare": 0.028,
@@ -980,18 +812,6 @@
         "est": true,
         "amount": 252.0,
         "exDate": "2026-04-22"
-      },
-      {
-        "stock": "00719B \u5143\u5927\u7f8e\u50b51-3",
-        "stock_id": "00719B",
-        "shares": 9000,
-        "perShare": 0.27,
-        "exDate": "2026-04-23",
-        "payDate": "2026-05-14",
-        "note": "115",
-        "amount": 2430.0,
-        "received": true,
-        "est": false
       },
       {
         "stock": "00719B \u5143\u5927\u7f8e\u50b51-3",
@@ -1014,511 +834,103 @@
         "est": true,
         "amount": 2400.0,
         "exDate": "2026-05-08"
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-05-19",
-        "payDate": "2026-06-12",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-05-19",
-        "payDate": "2026-06-12",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00850 \u5143\u5927\u53f0\u7063ESG",
-        "stock_id": "00850",
-        "shares": 1000,
-        "perShare": 0.85,
-        "exDate": "2026-05-22",
-        "payDate": "2026-06-12",
-        "note": "115",
-        "amount": 850.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u53f0\u7a4d\u96fb 2330",
-        "stock_id": "2330",
-        "shares": 100,
-        "perShare": 6.0,
-        "exDate": "2026-06-11",
-        "payDate": "2026-07-09",
-        "note": "114\u5e74\u7b2c4\u5b63",
-        "amount": 600.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00981A \u7d71\u4e00\u53f0\u80a1\u589e\u9577ETF",
-        "stock_id": "00981A",
-        "shares": 21000,
-        "perShare": 0.63,
-        "exDate": "2026-06-16",
-        "payDate": "2026-07-09",
-        "note": "115",
-        "amount": 13230.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00919 \u7fa4\u76ca\u53f0\u7063\u7cbe\u9078\u9ad8\u606f",
-        "stock_id": "00919",
-        "shares": 20000,
-        "perShare": 1.0,
-        "exDate": "2026-06-16",
-        "payDate": "2026-07-13",
-        "note": "115",
-        "amount": 20000.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-06-16",
-        "payDate": "2026-07-13",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-06-16",
-        "payDate": "2026-07-13",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u5927\u4e9e 1609",
-        "stock_id": "1609",
-        "shares": 192,
-        "perShare": 0.7,
-        "exDate": "2026-06-23",
-        "payDate": "2026-07-15",
-        "note": "114\u5e74",
-        "amount": 134.4,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u920a\u8c61 3293",
-        "stock_id": "3293",
-        "shares": 100,
-        "perShare": 36.0,
-        "exDate": "2026-07-08",
-        "payDate": "2026-08-07",
-        "note": "114\u5e74\u5f8c\u534a\u5e74\u5ea6",
-        "amount": 3600.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u4e2d\u4fe1\u91d1 2891",
-        "stock_id": "2891",
-        "shares": 4000,
-        "perShare": 2.5002,
-        "exDate": "2026-07-10",
-        "payDate": "2026-08-07",
-        "note": "114\u5e74",
-        "amount": 10000.96,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-07-16",
-        "payDate": "2026-08-11",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-07-16",
-        "payDate": "2026-08-11",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00719B \u5143\u5927\u7f8e\u50b51-3",
-        "stock_id": "00719B",
-        "shares": 9000,
-        "perShare": 0.27,
-        "exDate": "2026-07-21",
-        "payDate": "2026-08-10",
-        "note": "115",
-        "amount": 2430.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-08-18",
-        "payDate": "2026-09-11",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-08-18",
-        "payDate": "2026-09-11",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u5947\u92d0 3017",
-        "stock_id": "3017",
-        "shares": 100,
-        "perShare": 20.8816,
-        "exDate": "2026-08-19",
-        "payDate": "2026-09-23",
-        "note": "114\u5e74",
-        "amount": 2088.16,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00850 \u5143\u5927\u53f0\u7063ESG",
-        "stock_id": "00850",
-        "shares": 1000,
-        "perShare": 0.85,
-        "exDate": "2026-08-21",
-        "payDate": "2026-09-11",
-        "note": "115",
-        "amount": 850.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00981A \u7d71\u4e00\u53f0\u80a1\u589e\u9577ETF",
-        "stock_id": "00981A",
-        "shares": 21000,
-        "perShare": 0.63,
-        "exDate": "2026-09-16",
-        "payDate": "2026-10-13",
-        "note": "115",
-        "amount": 13230.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00919 \u7fa4\u76ca\u53f0\u7063\u7cbe\u9078\u9ad8\u606f",
-        "stock_id": "00919",
-        "shares": 20000,
-        "perShare": 1.1,
-        "exDate": "2026-09-16",
-        "payDate": "2026-10-15",
-        "note": "115",
-        "amount": 22000.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u53f0\u7a4d\u96fb 2330",
-        "stock_id": "2330",
-        "shares": 100,
-        "perShare": 7.0,
-        "exDate": "2026-09-16",
-        "payDate": "2026-10-08",
-        "note": "115\u5e74\u7b2c1\u5b63",
-        "amount": 700.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-09-16",
-        "payDate": "2026-10-15",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-09-16",
-        "payDate": "2026-10-15",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-10-19",
-        "payDate": "2026-11-13",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-10-19",
-        "payDate": "2026-11-13",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00719B \u5143\u5927\u7f8e\u50b51-3",
-        "stock_id": "00719B",
-        "shares": 9000,
-        "perShare": 0.27,
-        "exDate": "2026-10-22",
-        "payDate": "2026-11-11",
-        "note": "115",
-        "amount": 2430.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-11-17",
-        "payDate": "2026-12-11",
-        "note": "115",
-        "amount": 1656.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-11-17",
-        "payDate": "2026-12-11",
-        "note": "115",
-        "amount": 1260.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "00850 \u5143\u5927\u53f0\u7063ESG",
-        "stock_id": "00850",
-        "shares": 1000,
-        "perShare": 1.0,
-        "exDate": "2026-11-20",
-        "payDate": "2026-12-11",
-        "note": "115",
-        "amount": 1000.0,
-        "received": true,
-        "est": false
-      },
-      {
-        "stock": "\u53f0\u7a4d\u96fb 2330",
-        "stock_id": "2330",
-        "shares": 100,
-        "perShare": 7.0,
-        "exDate": "2026-12-10",
-        "payDate": "2027-01-07",
-        "note": "115\u5e74\u7b2c2\u5b63",
-        "amount": 700.0,
-        "received": false,
-        "est": false
-      },
-      {
-        "stock": "00981A \u7d71\u4e00\u53f0\u80a1\u589e\u9577ETF",
-        "stock_id": "00981A",
-        "shares": 21000,
-        "perShare": 0.16,
-        "exDate": "2026-12-16",
-        "payDate": "2027-01-11",
-        "note": "115",
-        "amount": 3360.0,
-        "received": false,
-        "est": false
-      },
-      {
-        "stock": "00919 \u7fa4\u76ca\u53f0\u7063\u7cbe\u9078\u9ad8\u606f",
-        "stock_id": "00919",
-        "shares": 20000,
-        "perShare": 1.25,
-        "exDate": "2026-12-16",
-        "payDate": "2027-01-13",
-        "note": "115",
-        "amount": 25000.0,
-        "received": false,
-        "est": false
-      },
-      {
-        "stock": "00937B \u7fa4\u76caESG\u6295\u7b49\u50b520+",
-        "stock_id": "00937B",
-        "shares": 23000,
-        "perShare": 0.072,
-        "exDate": "2026-12-16",
-        "payDate": "2027-01-13",
-        "note": "115",
-        "amount": 1656.0,
-        "received": false,
-        "est": false
-      },
-      {
-        "stock": "00772B \u4e2d\u4fe1\u516c\u53f8\u50b5",
-        "stock_id": "00772B",
-        "shares": 9000,
-        "perShare": 0.14,
-        "exDate": "2026-12-16",
-        "payDate": "2027-01-13",
-        "note": "115",
-        "amount": 1260.0,
-        "received": false,
-        "est": false
       }
     ],
-    "ytd_total": 270868.0,
-    "annual_estimate": 270868.0,
+    "ytd_total": 29302.0,
+    "annual_estimate": 351620.0,
     "next30d_estimate": 0,
-    "ytd_yield_pct": 3.17
+    "ytd_yield_pct": 0.34
   },
   "us_exposure": [
     {
       "sym": "LLY",
-      "value_usd": 7252.92,
-      "value_twd": 240159.0,
-      "direct_usd": 6696.25,
-      "etf_usd": 556.67
+      "value_usd": 7175.48,
+      "value_twd": 237616.0,
+      "direct_usd": 6620.85,
+      "etf_usd": 554.63
     },
     {
       "sym": "NVDA",
-      "value_usd": 6589.39,
-      "value_twd": 218188.0,
-      "direct_usd": 1913.38,
-      "etf_usd": 4676.01
+      "value_usd": 6587.43,
+      "value_twd": 218143.0,
+      "direct_usd": 1879.29,
+      "etf_usd": 4708.14
     },
     {
       "sym": "PANW",
-      "value_usd": 3660.44,
-      "value_twd": 121204.0,
-      "direct_usd": 3660.44,
+      "value_usd": 3576.93,
+      "value_twd": 118450.0,
+      "direct_usd": 3576.93,
       "etf_usd": 0.0
     },
     {
       "sym": "AAPL",
-      "value_usd": 2169.21,
-      "value_twd": 71827.0,
-      "direct_usd": 679.96,
-      "etf_usd": 1489.25
+      "value_usd": 2152.85,
+      "value_twd": 71292.0,
+      "direct_usd": 672.64,
+      "etf_usd": 1480.21
     },
     {
       "sym": "AVGO",
-      "value_usd": 2109.07,
-      "value_twd": 69835.0,
+      "value_usd": 2130.02,
+      "value_twd": 70536.0,
       "direct_usd": 0.0,
-      "etf_usd": 2109.07
+      "etf_usd": 2130.02
     },
     {
       "sym": "GOOGL",
-      "value_usd": 1976.57,
-      "value_twd": 65448.0,
+      "value_usd": 1969.02,
+      "value_twd": 65204.0,
       "direct_usd": 0.0,
-      "etf_usd": 1976.57
+      "etf_usd": 1969.02
     },
     {
       "sym": "MSFT",
-      "value_usd": 1951.54,
-      "value_twd": 64620.0,
+      "value_usd": 1942.34,
+      "value_twd": 64321.0,
       "direct_usd": 0.0,
-      "etf_usd": 1951.54
+      "etf_usd": 1942.34
     },
     {
       "sym": "AMD",
-      "value_usd": 1657.93,
-      "value_twd": 54897.0,
+      "value_usd": 1684.88,
+      "value_twd": 55795.0,
       "direct_usd": 0.0,
-      "etf_usd": 1657.93
+      "etf_usd": 1684.88
     },
     {
       "sym": "META",
-      "value_usd": 1175.38,
-      "value_twd": 38919.0,
+      "value_usd": 1167.75,
+      "value_twd": 38670.0,
       "direct_usd": 0.0,
-      "etf_usd": 1175.38
+      "etf_usd": 1167.75
     },
     {
       "sym": "TSLA",
-      "value_usd": 1038.76,
-      "value_twd": 34395.0,
+      "value_usd": 1042.79,
+      "value_twd": 34532.0,
       "direct_usd": 0.0,
-      "etf_usd": 1038.76
+      "etf_usd": 1042.79
     },
     {
       "sym": "AMZN",
-      "value_usd": 937.32,
-      "value_twd": 31036.0,
+      "value_usd": 931.93,
+      "value_twd": 30861.0,
       "direct_usd": 0.0,
-      "etf_usd": 937.32
+      "etf_usd": 931.93
     },
     {
       "sym": "TSM",
-      "value_usd": 874.55,
-      "value_twd": 28958.0,
+      "value_usd": 882.2,
+      "value_twd": 29214.0,
       "direct_usd": 0.0,
-      "etf_usd": 874.55
+      "etf_usd": 882.2
     },
     {
       "sym": "PATH",
-      "value_usd": 457.0,
-      "value_twd": 15132.0,
-      "direct_usd": 457.0,
+      "value_usd": 446.75,
+      "value_twd": 14794.0,
+      "direct_usd": 446.75,
       "etf_usd": 0.0
     },
     {
@@ -1619,49 +1031,49 @@
     "ath": 49822.55,
     "ath_date": "2026/10/06",
     "drop_pct": -22.05,
-    "ma20": 38497.7,
-    "ma60": 42014.23,
-    "ma240": 40677.19,
+    "ma20": 38618.54,
+    "ma60": 42174.91,
+    "ma240": 40637.66,
     "triggers": [
       {
         "name": "\u8dcc10%(\u5df2\u7834\u6708\u7dda)\u6295\u516515%",
         "trigger": 44840.3,
-        "amount": 256169.0,
+        "amount": 257272.0,
         "gap": -6005.0,
         "triggered": true
       },
       {
         "name": "\u8dcc15%(\u5df2\u7834\u5b63\u7dda)\u6295\u516520%",
         "trigger": 42349.17,
-        "amount": 341558.0,
+        "amount": 343029.0,
         "gap": -3514.0,
         "triggered": true
       },
       {
         "name": "\u7834\u5b63\u7dda\u6295\u516525%",
-        "trigger": 42014.23,
-        "amount": 426948.0,
-        "gap": -3179.0,
+        "trigger": 42174.91,
+        "amount": 428786.0,
+        "gap": -3340.0,
         "triggered": true
       },
       {
         "name": "\uff08\u7d04\u5e74\u7dda\uff09\u783419%\u6295\u516510%",
         "trigger": 40356.27,
-        "amount": 170779.0,
+        "amount": 171514.0,
         "gap": -1521.0,
         "triggered": true
       },
       {
         "name": "\u783420%\u6295\u516510%",
         "trigger": 39858.04,
-        "amount": 170779.0,
+        "amount": 171514.0,
         "gap": -1023.0,
         "triggered": true
       },
       {
         "name": "\u5e74\u7dda\u4e0b\u783420%\u6295\u516510%",
         "trigger": 39858.04,
-        "amount": 170779.0,
+        "amount": 171514.0,
         "gap": -1023.0,
         "triggered": true
       }
@@ -1670,8 +1082,9 @@
   "logs": {
     "yfinance": "ok (23 prices)",
     "twse_backup": "ok (2 prices)",
-    "usd_twd": 33.112,
-    "finmind": "ok (upcoming:0, ytd:49)",
+    "usd_twd": 33.115,
+    "finmind": "ok (upcoming:0, ytd:0)",
+    "yf_dividends": "ok (upcoming:0, ytd:0)",
     "twii": "ok (38,835 | ATH:49,823)"
   }
 }
